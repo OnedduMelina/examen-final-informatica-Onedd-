@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:Oeddu Melina Nicole**
+- **Tecnicatura:** (Marketing Digital)
+- **Cohorte / turno:INTENSIVO**
+- **Fecha:15/12**
